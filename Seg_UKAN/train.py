@@ -86,7 +86,7 @@ def parse_args():
     
     # dataset
     parser.add_argument('--dataset', default='busi', help='dataset name')      
-    parser.add_argument('--data_dir', default='inputs', help='dataset dir')
+    parser.add_argument('--data_dir', default=r'/home/msp-3060/U-KAN/Seg_UKAN/inputs/tongue', help='dataset dir')
 
     parser.add_argument('--output_dir', default='outputs', help='ouput dir')
 

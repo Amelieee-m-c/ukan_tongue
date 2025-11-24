@@ -68,7 +68,7 @@ def main():
     img_ext = '.png'
 
     if dataset_name == 'busi':
-        mask_ext = '_mask.png'
+        mask_ext = '.png'
     elif dataset_name == 'glas':
         mask_ext = '.png'
     elif dataset_name == 'cvc':
