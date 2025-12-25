@@ -39,7 +39,7 @@ import subprocess
 from pdb import set_trace as st
 
 
-ARCH_NAMES = archs.__all__
+#ARCH_NAMES = archs.__all__
 LOSS_NAMES = losses.__all__
 LOSS_NAMES.append('BCEWithLogitsLoss')
 
@@ -85,7 +85,7 @@ def parse_args():
                         ' (default: BCEDiceLoss)')
     
     # dataset
-    parser.add_argument('--dataset', default='busi', help='dataset name')      
+    parser.add_argument('--dataset', default='cvc', help='dataset name')
     parser.add_argument('--data_dir', default=r'/home/msp-3060/U-KAN/Seg_UKAN/inputs/tongue', help='dataset dir')
 
     parser.add_argument('--output_dir', default='outputs', help='ouput dir')
@@ -323,7 +323,7 @@ def main():
     img_ext = '.png'
 
     if dataset_name == 'busi':
-        mask_ext = '_mask.png'
+        mask_ext = '.png'
     elif dataset_name == 'glas':
         mask_ext = '.png'
     elif dataset_name == 'cvc':
